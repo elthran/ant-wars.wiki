@@ -9,6 +9,7 @@ Add alias for docker compose to .bashrc
 - `docker-compose down -v`
 - `docker ps`
 ```
+# https://stackoverflow.com/a/42116347
 removecontainers() {
     docker stop $(docker ps -aq)
     docker rm $(docker ps -aq)
